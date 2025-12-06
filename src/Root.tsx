@@ -11,15 +11,17 @@ import { Composition } from "remotion";
 import { IMessageDialogueVideo, iMessageDialogueVideoSchema } from "./compositions/IMessageDialogue/IMessageDialogue";
 
 export const RemotionRoot: React.FC = () => {
+  
   return (
     <>
+    
       <Composition
         id="IMessageDialogueVideo"
         component={IMessageDialogueVideo}
         calculateMetadata={({ props }) => {
           // Use backend-calculated duration or reasonable default
           const duration = props.durationInFrames || 600; // 20 seconds default
-
+          
           return {
             durationInFrames: duration,
           };
