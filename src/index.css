@@ -1,0 +1,7 @@
+/**
+ * Global styles with Tailwind CSS
+ *
+ * Tailwind v4 uses a single import statement.
+ * All utility classes are available automatically.
+ */
+@import "tailwindcss";
